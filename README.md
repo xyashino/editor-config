@@ -5,12 +5,13 @@ VSCode/Cursor settings backup. Use with VS Code or Cursor.
 ## Contents
 
 - **`settings.json`** — Editor preferences (theme, fonts, formatters, key bindings-related options, etc.)
+- **`keybindings.json`** — Custom keybindings (e.g. **Ctrl+W W** = expand selection / select current code block; **Ctrl+W** no longer closes the editor).
 
 ## Apply
 
-**Cursor:** Copy `settings.json` to `~/.config/Cursor/User/settings.json`.
+**Cursor:** Copy `settings.json` to `~/.config/Cursor/User/settings.json`. Copy `keybindings.json` to `~/.config/Cursor/User/keybindings.json`.
 
-**VS Code:** Copy `settings.json` to `~/.config/Code/User/settings.json`.
+**VS Code:** Copy `settings.json` to `~/.config/Code/User/settings.json`. Copy `keybindings.json` to `~/.config/Code/User/keybindings.json`.
 
 Or use **Settings Sync** and paste/merge the contents into your user settings.
 
